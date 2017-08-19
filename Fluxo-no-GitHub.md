@@ -1,0 +1,1 @@
+Regras de Uso do github
